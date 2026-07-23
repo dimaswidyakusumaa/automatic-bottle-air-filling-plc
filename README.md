@@ -66,3 +66,16 @@ This project enhanced my practical skills in:
 **Semester:** 5th Semester
 
 **Institution:** Universitas Negeri Semarang
+
+## 📷 Project Documentation
+
+### 2D Prototype Design
+
+![Prototype](Images/Prototype-2D.png)
+
+---
+
+### PLC Ladder Logic
+
+![Ladder](Images/Ladder-Logic.png) 
+
