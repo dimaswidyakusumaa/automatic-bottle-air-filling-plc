@@ -71,11 +71,8 @@ This project enhanced my practical skills in:
 
 ### 2D Prototype Design
 
-![Prototype](Images/Prototype-2D.png)
-
----
+![Prototype](DESIGN%202D%20PROTOTYPE.png)
 
 ### PLC Ladder Logic
 
-![Ladder](Images/Ladder-Logic.png) 
-
+![Ladder](LADDER%20PLC%20OUTSEAL.png)
